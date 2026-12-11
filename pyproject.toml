@@ -1,0 +1,22 @@
+[project]
+name = "m4-iaas"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "boto3>=1.44.23",
+    "fastapi>=0.167.0",
+    "scipy>=1.18.1",
+    "torch>=2.15.0",
+    "transformers==4.46.3",
+    "uvicorn>=0.56.0",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = [
+  { index = "pytorch-cpu" },
+]

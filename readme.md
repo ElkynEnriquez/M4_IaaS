@@ -12,3 +12,6 @@ Andina Stereo es una emisora y portal de noticias de Pasto. Pública alrededor d
 
 Enlace al repositorio de GitHub:
 https://github.com/ElkynEnriquez/M4_IaaS
+
+Enlace al vido de presentación:
+https://youtu.be/3WOxTCuSxzU
